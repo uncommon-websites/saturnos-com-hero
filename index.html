@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saturn Hero Section</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        saturnBlue: '#0505D8',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for exact visual matching */
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900 relative min-h-screen flex flex-col">
+
+    <!-- Navigation -->
+    <header class="border-b border-gray-200 bg-white sticky top-0 z-40">
+        <div class="max-w-[1440px] mx-auto px-6 h-[72px] flex items-center justify-between">
+            <!-- Logo -->
+            <div class="w-32">
+                <a href="#" class="font-serif text-2xl tracking-wide text-black font-medium">SATURN</a>
+            </div>
+
+            <!-- Centered Links -->
+            <nav class="hidden md:flex items-center space-x-10 text-[15px] text-gray-600 font-normal">
+                <a href="#" class="hover:text-black transition-colors">Security</a>
+                <a href="#" class="hover:text-black transition-colors">Customers</a>
+                <a href="#" class="hover:text-black transition-colors">About us</a>
+                <a href="#" class="hover:text-black transition-colors">Journal</a>
+            </nav>
+
+            <!-- Login Button -->
+            <div class="w-32 flex justify-end">
+                <a href="#" class="bg-gray-100 hover:bg-gray-200 text-gray-900 px-5 py-2 rounded text-sm font-medium transition-colors">
+                    Login
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="flex-grow flex flex-col items-center w-full">
+        
+        <!-- Text Content -->
+        <div class="w-full max-w-4xl mx-auto px-4 pt-24 pb-16 text-center">
+            <h1 class="font-serif text-5xl md:text-[64px] leading-[1.1] text-black mb-6">
+                Unlock your advice<br>firm’s potential
+            </h1>
+            
+            <p class="text-gray-500 text-lg md:text-[17px] leading-relaxed max-w-2xl mx-auto mb-10 font-normal">
+                Enhance client experience and boost your team's productivity. Augment your current processes and empower your team to deliver excellence at scale.
+            </p>
+            
+            <a href="#" class="inline-flex items-center gap-2 bg-saturnBlue hover:bg-blue-800 text-white text-[15px] font-semibold px-6 py-3.5 rounded transition-colors">
+                Get in touch with us
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                </svg>
+            </a>
+        </div>
+
+        <!-- Hero Image -->
+        <div class="w-full max-w-[1440px] mx-auto h-[500px] md:h-[600px] overflow-hidden relative">
+            <!-- Using placeholder with a specific color to match the warm tone of the original screenshot -->
+            <img src="https://placehold.co/1440x800/4a4036/ffffff?text=Office+Meeting+Scene" alt="Team meeting" class="w-full h-full object-cover object-center opacity-90">
+            
+            <!-- Gradient overlay to simulate the lighting in the original photo if needed, 
+                 though placeholder handles the bulk. Adding a slight dark fade at bottom for realism. -->
+            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent pointer-events-none"></div>
+        </div>
+
+    </main>
+
+    <!-- Cookie Consent Banner -->
+    <div class="fixed bottom-4 right-4 z-50 bg-white rounded-lg shadow-[0_4px_20px_rgba(0,0,0,0.1)] border border-gray-100 p-4 max-w-sm flex items-center gap-4 animate-fade-in-up">
+        <p class="text-sm text-gray-600 leading-snug">
+            We use cookies to personalize content, run ads, and analyze traffic.
+        </p>
+        <button class="bg-gray-100 hover:bg-gray-200 text-gray-800 text-xs font-medium px-4 py-2 rounded transition-colors whitespace-nowrap">
+            Okay
+        </button>
+    </div>
+
+</body>
+</html>
