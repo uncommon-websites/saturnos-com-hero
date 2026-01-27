@@ -7,71 +7,59 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        serif: ['Playfair Display', 'serif'],
-                    },
-                    colors: {
-                        saturnBlue: '#0505D8',
-                    }
-                }
-            }
-        }
-    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
-        /* Custom styles for exact visual matching */
         body {
+            font-family: 'Inter', sans-serif;
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
         }
+        .font-serif-display {
+            font-family: 'Playfair Display', serif;
+        }
     </style>
 </head>
-<body class="bg-white text-gray-900 relative min-h-screen flex flex-col">
+<body class="bg-white text-gray-900 min-h-screen flex flex-col relative">
 
-    <!-- Navigation -->
-    <header class="border-b border-gray-200 bg-white sticky top-0 z-40">
-        <div class="max-w-[1440px] mx-auto px-6 h-[72px] flex items-center justify-between">
-            <!-- Logo -->
-            <div class="w-32">
-                <a href="#" class="font-serif text-2xl tracking-wide text-black font-medium">SATURN</a>
+    <!-- Header -->
+    <header class="border-b border-gray-200 bg-white w-full">
+        <div class="max-w-[1440px] mx-auto px-6 h-[88px] flex items-center">
+            <!-- Logo Area -->
+            <div class="w-48 flex-shrink-0">
+                <span class="text-[32px] font-serif-display tracking-wide text-black font-medium">SATURN</span>
             </div>
-
-            <!-- Centered Links -->
-            <nav class="hidden md:flex items-center space-x-10 text-[15px] text-gray-600 font-normal">
+            
+            <!-- Centered Navigation -->
+            <nav class="hidden md:flex flex-1 justify-center space-x-12 text-[#555555] text-[15px]">
                 <a href="#" class="hover:text-black transition-colors">Security</a>
                 <a href="#" class="hover:text-black transition-colors">Customers</a>
                 <a href="#" class="hover:text-black transition-colors">About us</a>
                 <a href="#" class="hover:text-black transition-colors">Journal</a>
             </nav>
 
-            <!-- Login Button -->
-            <div class="w-32 flex justify-end">
-                <a href="#" class="bg-gray-100 hover:bg-gray-200 text-gray-900 px-5 py-2 rounded text-sm font-medium transition-colors">
+            <!-- Right Action -->
+            <div class="w-48 flex justify-end flex-shrink-0">
+                <a href="#" class="bg-[#f3f4f6] hover:bg-gray-200 text-black px-6 py-2.5 rounded text-[14px] font-medium transition-colors">
                     Login
                 </a>
             </div>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <main class="flex-grow flex flex-col items-center w-full">
+    <!-- Main Content -->
+    <main class="flex-grow flex flex-col items-center pt-24 w-full">
         
-        <!-- Text Content -->
-        <div class="w-full max-w-4xl mx-auto px-4 pt-24 pb-16 text-center">
-            <h1 class="font-serif text-5xl md:text-[64px] leading-[1.1] text-black mb-6">
+        <!-- Hero Text Block -->
+        <div class="max-w-4xl mx-auto px-4 text-center mb-24">
+            <h1 class="font-serif-display text-5xl md:text-[68px] leading-[1.1] text-black mb-8 font-normal tracking-tight">
                 Unlock your advice<br>firm’s potential
             </h1>
             
-            <p class="text-gray-500 text-lg md:text-[17px] leading-relaxed max-w-2xl mx-auto mb-10 font-normal">
+            <p class="text-gray-500 text-lg md:text-[18px] leading-[1.6] max-w-2xl mx-auto mb-10 font-normal">
                 Enhance client experience and boost your team's productivity. Augment your current processes and empower your team to deliver excellence at scale.
             </p>
-            
-            <a href="#" class="inline-flex items-center gap-2 bg-saturnBlue hover:bg-blue-800 text-white text-[15px] font-semibold px-6 py-3.5 rounded transition-colors">
+
+            <a href="#" class="inline-flex items-center justify-center bg-[#0000d3] hover:bg-blue-800 text-white text-[15px] font-bold py-3.5 px-6 rounded transition-colors gap-2">
                 Get in touch with us
                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
@@ -80,23 +68,19 @@
         </div>
 
         <!-- Hero Image -->
-        <div class="w-full max-w-[1440px] mx-auto h-[500px] md:h-[600px] overflow-hidden relative">
-            <!-- Using placeholder with a specific color to match the warm tone of the original screenshot -->
-            <img src="https://placehold.co/1440x800/4a4036/ffffff?text=Office+Meeting+Scene" alt="Team meeting" class="w-full h-full object-cover object-center opacity-90">
-            
-            <!-- Gradient overlay to simulate the lighting in the original photo if needed, 
-                 though placeholder handles the bulk. Adding a slight dark fade at bottom for realism. -->
-            <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent pointer-events-none"></div>
+        <div class="w-full max-w-[1600px] mx-auto">
+            <!-- Placeholder for the office meeting image -->
+            <img src="https://placehold.co/1600x900" alt="Team collaboration in office" class="w-full h-auto object-cover block">
         </div>
 
     </main>
 
     <!-- Cookie Consent Banner -->
-    <div class="fixed bottom-4 right-4 z-50 bg-white rounded-lg shadow-[0_4px_20px_rgba(0,0,0,0.1)] border border-gray-100 p-4 max-w-sm flex items-center gap-4 animate-fade-in-up">
-        <p class="text-sm text-gray-600 leading-snug">
+    <div class="fixed bottom-6 right-6 z-50 bg-white rounded-lg shadow-[0_4px_24px_rgba(0,0,0,0.08)] border border-gray-100 p-4 flex items-center gap-4 max-w-md">
+        <div class="text-[13px] text-gray-600 font-normal leading-snug">
             We use cookies to personalize content, run ads, and analyze traffic.
-        </p>
-        <button class="bg-gray-100 hover:bg-gray-200 text-gray-800 text-xs font-medium px-4 py-2 rounded transition-colors whitespace-nowrap">
+        </div>
+        <button class="bg-[#f3f4f6] hover:bg-gray-200 text-gray-900 px-4 py-2 rounded text-xs font-medium transition-colors whitespace-nowrap">
             Okay
         </button>
     </div>
